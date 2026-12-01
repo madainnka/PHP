@@ -1,0 +1,84 @@
+body{
+    font-family: Trebuchet MS, sans-serif;
+}
+
+header{
+    background-color: #b17948;
+    color: white;
+    padding: 5px;
+    text-align: center;
+}
+main{
+    height: 400px;
+}
+footer{
+    background-color: #b17948;
+    color: white;
+    padding: 5px;
+    text-align: center;
+    clear: both;
+}
+
+nav{
+    background-color: #d9a97e;
+    color: white;
+    text-align: center;
+}
+#lewy{
+    float: left;
+}
+#lewy1{
+    width: 40%;
+    height: 200px;
+    
+}
+
+#lewy2{
+     width: 40%;
+    height: 200px;
+}
+#prawy{
+    float: left;
+}
+
+#prawy1{
+    width: 60%;
+    height: 120px;
+    
+    margin: 20px;
+}
+
+#prawy2{
+    width: 60%;
+    height: 400px;
+    overflow: scroll;
+}
+
+a{
+    color: white;
+    font-size: 150%;
+    margin: 30px;
+
+}
+#img3{
+    float: right;
+    margin: 20px;
+    
+}
+
+#h4{
+    float: right;
+    color: red;
+    font-size: 120%;
+}
+
+.recepty{
+    background-color: peachpuff;
+    padding: 20px;
+    margin: 40px;
+    border-radius: 20px;
+}
+
+.recepty:hover{
+    background-color: #d9a97e;
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konto pacjenta</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+    <header>
+        <h2>Strefa Pacjenta</h2>
+    </header>
+    <nav>
+        <a href="index.html">Strona Główna</a>
+        <a href="recepty.html">Recepty</a>
+        <a href="skierowania.html">Skierowania</a>
+    </nav>
+    
+    
+    <main>
+        <div id="lewy">
+        <section id="lewy1">
+            <img src="pacjent.png" alt="dane pacjenta">
+            <h3>Dane Pacjenta</h3>
+            <p>Agnieszka</p>
+            <p>Nowak</p>
+        </section>
+        <section id="lewy2">
+            <img src="lekarz.png" alt="dane lekarza">
+            <h3>Dane Lekarza</h3>
+            <p>lek. Marian Kowal</p>
+            <p>numer PWZ:4387203</p>
+        </section>
+       </div>
+
+       <div id="prawy">
+        <section id="prawy1">
+            <img src="recepta.png" id="img3" alt="dane recept">
+            <h3>Dane Recept</h3>
+        </section>
+        <section id="prawy2"></section>
+        </div>
+    </main>
+   
+   
+    <footer>
+        <p><em>Autor strony: 00000000</em></p>
+    </footer>
+
+    <script>
+        var pacjenci = {
+    "id": "1",
+    "imie": "Agnieszka",
+    "nazwisko": "Nowak",
+    "wystawca": "lek. Marian Kowal",
+    "numer": "4387203",
+    "recepty": [
+        {"id": "0",  "data": "8.03.2025", "kod": "1220", "lek1": "Witamina C", "lek2": "Potas", "lek3": "Syrop prawoślazowy"},    
+        {"id": "1",  "data": "23.04.2025", "kod": "4634", "lek1": "APAP", "lek2": "Witamina B", "lek3": ""},    
+        {"id": "2",  "data": "13.05.2025", "kod": "2913", "lek1": "Melatonina", "lek2": "", "lek3": ""},    
+        {"id": "3",  "data": "30.10.2025", "kod": "1105", "lek1": "Witamina C", "lek2": "Calcium", "lek3": "Sinupret"}
+    ]
+};
+
+
+let div = document.createElement("div");
+
+pacjent.recepty.forEach(function(recepta) {
+    let receptaDiv = document.createElement("div");
+
+    receptaDiv.classList.add("recepta");
+
+    receptaDiv.innerHTML = `
+        <p>Data wystawienia: ${recepta.data}</p>
+        <p>Recepta ID: ${recepta.id}</p>
+        <p>Kod recepty: ${recepta.kod}</p>
+        <p>Leki: ${recepta.lek1}${recepta.lek2 ? ', ' + recepta.lek2 : ''}${recepta.lek3 ? ', ' + recepta.lek3 : ''}</p>
+    `;
+
+    receptyContainer.appendChild(receptaDiv);
+});
+
+
+    </script>
+    
+</body>
+</html>
