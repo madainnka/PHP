@@ -1,0 +1,37 @@
+body{
+    font-family: Comic Sans MS, sans-serif;
+}
+
+header{
+    height: 100px;
+    width: 70%;
+    text-align: center;
+    background-color: paleturquoise;
+    border-radius: 20px;
+    padding: 2%;
+   }
+
+main{
+ width: 70%;
+    text-align: center;
+}
+
+aside{
+     background-color: paleturquoise;
+    border-radius: 20px;
+    width: 25%;
+    height: 700px;
+    line-height: 2;
+}
+
+footer{
+    padding-top: 10px;
+}
+
+section{
+    border-style: dashed;
+    border-radius: 1px;
+    border-color: dimgray;
+    margin: 10px 50px;
+    height: 400px;
+}
